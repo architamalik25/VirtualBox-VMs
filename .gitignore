@@ -1,0 +1,21 @@
+# Ignore VirtualBox disk images
+*.vdi
+*.vmdk
+*.vhd
+
+# Ignore saved VM states
+*.sav
+
+# Ignore VirtualBox snapshots
+Snapshots/
+
+# Ignore VirtualBox logs
+Logs/
+*.log
+
+# Ignore automatically generated .vbox backup files
+*.vbox-prev
+
+# Optional: ignore all VM definitions too
+# Uncomment below if you don’t want to track any VM configs
+# *.vbox
